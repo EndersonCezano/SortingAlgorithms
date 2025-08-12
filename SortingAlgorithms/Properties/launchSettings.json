@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SortingAlgorithms": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
